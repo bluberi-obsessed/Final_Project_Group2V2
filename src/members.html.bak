@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SmartCommGuard Demo — Team Portfolio</title>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="project-title">SmartCommGuard Demo</h1>
+      <p class="project-sub">BSCS 3A — Team 2</p>
+      <p class="project-subtle">Course: Web Development</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="members-section">
+      <h2>Members</h2>
+      <div id="members-grid" class="cards-grid" aria-live="polite">
+        <!-- Cards will be injected here -->
+      </div>
+    </section>
+
+    <!-- Template for expanded card details (rendered inside each card) -->
+    <template id="details-template">
+      <div class="details">
+        <div class="sections">
+          <div class="section-block" data-section="hoa">
+            <div class="section-header">
+              <h3>HOA</h3>
+              <button class="toggle-section" aria-expanded="true">Show less</button>
+            </div>
+            <div class="section-content"></div>
+          </div>
+
+          <div class="section-block" data-section="exam">
+            <div class="section-header">
+              <h3>Exam</h3>
+              <button class="toggle-section" aria-expanded="false">Show more</button>
+            </div>
+            <div class="section-content"></div>
+          </div>
+
+          <div class="section-block" data-section="reflection">
+            <div class="section-header">
+              <h3>Reflection</h3>
+              <button class="toggle-section" aria-expanded="false">Show more</button>
+            </div>
+            <div class="section-content"></div>
+          </div>
+        </div>
+      </div>
+    </template>
+  </main>
+
+  <script src="members.js" type="module"></script>
+</body>
+</html>

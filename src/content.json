@@ -1,0 +1,25 @@
+{
+  "projectInfo": {
+    "groupName": "Group 2",
+    "projectTitle": "SmartCommGuard Demo",
+    "course": "Web Development",
+    "submissionDate": "2025-11-21",
+    "github": "https://github.com/moussecake22/Final_Project_Group_2"
+  },
+  "members": [
+    {
+      "name": "Hazel Cruz",
+      "student_number": "2025-00123",
+      "email": "hazel.cruz@email.com",
+      "github_account": "https://github.com/hazelcruz",
+      "data_file": "data/hazel.json"
+    },
+    {
+      "name": "John Reyes",
+      "student_number": "2025-00124",
+      "email": "john.reyes@email.com",
+      "github_account": "https://github.com/johnreyes",
+      "data_file": "data/john.json"
+    }
+  ]
+}
